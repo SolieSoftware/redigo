@@ -1,0 +1,2 @@
+# redigo
+A simple key value store written in go
